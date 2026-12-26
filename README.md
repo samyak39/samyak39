@@ -1,43 +1,33 @@
-# Hi there, I'm Samyak Jain! 👋
+![Samyak Jain — Software engineer, LLM evaluation and developer tools. A patch branches into target and regression tests before the results merge.](evaluation.svg)
 
-**Software Engineer @ [Ethara AI](https://ethara.ai)** · working on LLM training & AI systems
+[Portfolio](https://samyak39.github.io/) · [LinkedIn](https://www.linkedin.com/in/samyak39/) · [LeetCode](https://leetcode.com/sam399) · [Email](mailto:samyakjainsj2002@gmail.com)
 
-🌐 **Portfolio: [samyak39.github.io](https://samyak39.github.io)**
+I'm **Samyak**, a software engineer at [Ethara AI](https://ethara.ai/) in Delhi NCR. I work on LLM post-training and evaluation, from designing coding tasks around pull requests to rebuilding the environments agents need to solve them.
 
-I build AI-powered systems and scalable Python solutions. My work spans the LLM training pipeline — structured reasoning trajectories, Docker-based reproducible training environments, GitHub PR bundle workflows, and complex reasoning tasks for AI models. On the side, I'm going deeper into system design, MLOps, and backend development.
+## How do you know a coding agent fixed a bug?
 
-### 🚀 About Me
+[**LLM Agent Evaluation Pipeline**](https://github.com/samyak39/llm-agent-eval-pipeline) is my B.Tech dissertation project. It checks two things about a proposed patch. Does the failing test now pass? Did the tests that passed before stay green?
 
-- 💼 **Software Engineer at Ethara AI** — started as an LLM Post Trainee intern, promoted to full-time within 6 months
-- 🎓 B.Tech in Artificial Intelligence & Data Science, GTBIT (GGSIPU), Delhi — Class of 2026, CGPA 8.7
-- ⚔️ **500+ DSA problems solved** across LeetCode, GeeksforGeeks & CodeChef; LeetCode weekly contest regular
-- 🧪 Building an **LLM Agent Evaluation Pipeline** (dissertation): benchmarking autonomous coding agents on long-horizon tasks using historical GitHub PRs and containerized execution
-- 🏓 Gold medalist in inter-college Table Tennis · Tech member of NEXUS (AI-ML) society
+Try the two sample tasks locally with Python 3. The demo uses a scripted agent, so you can inspect the scoring logic without a model key.
 
-### 💻 Tech Stack & Tools
+```bash
+git clone https://github.com/samyak39/llm-agent-eval-pipeline.git
+cd llm-agent-eval-pipeline
+python3 run_pipeline.py
+```
 
-- **Languages:** Python, C++
-- **AI/ML:** LLM evaluation & training, Scikit-Learn, TensorFlow, Pandas, NumPy
-- **Infra & Dev:** Docker, Git/GitHub
-- **Web & GUI:** HTML, CSS, JavaScript, Tkinter
-- **Databases:** MySQL, MongoDB
+Open `trajectory_output.json` to trace the actions behind each result. The runner also writes a Dockerfile for each task.
 
-### 🛠️ Featured Projects
+## Selected projects
 
-- 🌐 **[Portfolio Website](https://github.com/samyak39/samyak39.github.io)** — my personal site, built from scratch with pure HTML/CSS/JS — featuring two playable games ported from my Python projects, an interactive AI-core reactor, a working contact form, and live stats. **[See it live →](https://samyak39.github.io)**
+| Project | What to try |
+| --- | --- |
+| [Voice shopping assistant](https://github.com/samyak39/voice-assisstant) | Add an item by voice and follow the request from the browser through FastAPI to SQLite. |
+| [Shailanchal Graphics](https://shailanchal-graphics.vercel.app/) | Switch between Hindi and English on a Next.js site for a print business. |
+| [Portfolio](https://samyak39.github.io/) · [Source](https://github.com/samyak39/samyak39.github.io) | Play the browser versions of my two Tkinter games, [Bounce](https://github.com/samyak39/SamBounceGame) and [Colour Game](https://github.com/samyak39/Colour-game). |
 
-- **[Shailanchal Graphics](https://shailanchal-graphics.vercel.app)** — Production website for a 30-year-old design & printing business. Next.js 14, bilingual (Hindi/English), quote pipeline with email + WhatsApp. Deployed on Vercel.
+## Background
 
-- 🤖 **LLM Agent Evaluation Pipeline** — end-to-end evaluation of LLM coding agents using historical GitHub Pull Requests and containerized execution (dissertation, in progress)
+I joined Ethara AI as an LLM Post Trainee and moved into software engineering in July 2026. I studied Artificial Intelligence and Data Science at GTBIT, GGSIPU. Away from the keyboard, I play table tennis.
 
-- 📈 **Sales Prediction Model** — ML model forecasting future sales from historical data (Scikit-Learn, EDA, preprocessing)
-
-- 🎮 **[Bounce Ball Game](https://github.com/samyak39/SamBounceGame)** — interactive desktop game with real-time collision detection and event-driven mechanics (Python, Tkinter)
-
-### 📊 LeetCode Stats
-
-[![LeetCode Stats](https://leetcard.jacoblin.cool/sam399?theme=dark&font=Karma&ext=contest)](https://leetcode.com/sam399)
-
-### 📫 Connect with me
-
-📧 samyakjainsj2002@gmail.com · [LinkedIn](https://linkedin.com/in/samyak39) · [LeetCode](https://leetcode.com/sam399) · [Portfolio](https://samyak39.github.io)
+**Tools I work with** · Python, C++, Docker, Git, FastAPI, scikit-learn, SQL and JavaScript
