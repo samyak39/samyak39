@@ -4,6 +4,16 @@
 
 I'm **Samyak**, a software engineer at [Ethara AI](https://ethara.ai/) in Delhi NCR. I work on LLM post-training and evaluation, from designing coding tasks around pull requests to rebuilding the environments agents need to solve them.
 
+## Interactive AI tools
+
+Run these in a browser with the sample data, or use the CLI on your own JSON.
+
+| Live demo | What to try | Code |
+| --- | --- | --- |
+| [**Spanloom**](https://samyak39.github.io/spanloom.html) | Trace a slow model call and check token costs against a budget. | [Source](https://github.com/samyak39/spanloom) |
+| [**BatchScope**](https://samyak39.github.io/batchscope.html) | Compare three inference schedulers on the same simulated traffic. | [Source](https://github.com/samyak39/batchscope) |
+| [**RankBench**](https://samyak39.github.io/rankbench.html) | Tune BM25 and trigram fusion, then measure gains and regressions. | [Source](https://github.com/samyak39/rankbench) |
+
 ## How do you know a coding agent fixed a bug?
 
 [**LLM Agent Evaluation Pipeline**](https://github.com/samyak39/llm-agent-eval-pipeline) is my B.Tech dissertation project. It checks two things about a proposed patch. Does the failing test now pass? Did the tests that passed before stay green?
